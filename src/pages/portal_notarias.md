@@ -21,6 +21,29 @@ Además, se realizarán depuraciones periódicas de las cuentas que no se usen.
 - [Ingresar y activar la verificación en dos pasos](/portal_notarias/ingresar)
 - [Edictos: subir, consultar, editar y eliminar](/portal_notarias/edictos)
 
+## Registro de una nueva Notaría
+
+Para solicitar el alta de una Notaría mande un mensaje a edictos@pjecz.gob.mx desde su cuenta institucional. Incluya por favor como archivos PDF:
+
+- Documentación del FIAT (patente notarial).
+- Documentación del titular: acta de nacimiento y cédula profesional.
+- Comprobante de domicilio.
+- Correo electrónico oficial de la Notaría.
+
+Dicha solicitud estará sujeta a verificación y aprobación.
+
+## Registro de un nuevo usuario de una Notaría
+
+Desde la dirección de correo electrónico de la Notaría debe enviar un mensaje a edictos@pjecz.gob.mx con la siguiente información.
+
+- Número de notaría y distrito judicial
+- Nombre completo
+- CURP
+- Teléfono celular
+- Correo electrónico
+
+Si el mensaje no proviene de la cuenta oficial de la Notaría, no será tomando en cuenta.
+
 ## Preguntas frecuentes
 
 - **¿Puedo seguir enviando edictos por correo electrónico?**
@@ -31,7 +54,7 @@ Además, se realizarán depuraciones periódicas de las cuentas que no se usen.
     - Un teléfono celular con una app autenticadora gratuita, como Google Authenticator, Microsoft Authenticator o Authy.
     - Vea la guía [Ingresar y activar la verificación en dos pasos](/portal_notarias/ingresar).
 - **Antes entraba con Google o Microsoft. ¿Puedo seguir haciéndolo?**
-    - Sí. Use el botón **Ingresar con Google** o **Ingresar con Microsoft** con la cuenta registrada. Ya no está disponible el ingreso con GitHub.
+    - Sí. Use el botón **Ingresar con Google** o **Ingresar con Microsoft** con la cuenta registrada.
     - Si prefiere entrar con correo electrónico y contraseña, cree su contraseña con el enlace **¿Olvidó su contraseña?** de la página de inicio de sesión.
 - **Cambié o perdí mi teléfono, o borré la app autenticadora. ¿Qué hago?**
     - Escríbanos a edictos@pjecz.gob.mx y reiniciaremos su verificación en dos pasos. Al volver a entrar, el portal le mostrará un nuevo código QR para activarla de nuevo.
