@@ -1,14 +1,10 @@
 ---
 import DefaultLayout from "../layouts/DefaultLayout.astro";
 import LinkDocumentation from "../components/LinkDocumentation.astro";
-import LinkPlatform from "../components/LinkPlatform.astro";
 
 import iconoPlataformaWeb from "../assets/img/icono-plataforma-web.png";
-import iconoSistemaCitas from "../assets/img/icono-sistema-citas.png";
 import iconoPortalNotarias from "../assets/img/icono-portal-notarias.png";
 import iconoTramitesServicios from "../assets/img/icono-tramites-servicios.png";
-import iconoPlataformaArchivoJudicial from "../assets/img/icono-plataforma-archivo-judicial.png";
-import iconoPlataformaOrion from "../assets/img/icono-plataforma-orion.png";
 
 const plataformas = [
     {
@@ -18,14 +14,6 @@ const plataformas = [
             "Gestión de la información interna y externa, como descargar recibos de nómina y crear tickets de soporte técnico.",
         url: "",
         docs: "/plataforma_web",
-    },
-    {
-        title: "Sistema de Citas",
-        icono: iconoSistemaCitas,
-        description:
-            "Agendar citas en las oficinas y juzgados del Poder Judicial.",
-        url: "",
-        docs: "/sistema_citas",
     },
     {
         title: "Portal de Notarías",
@@ -42,21 +30,6 @@ const plataformas = [
             "Realizar el pago de los trámites y servicios por banca electrónica.",
         url: "",
         docs: "https://www.pjecz.gob.mx/tramites-y-servicios/",
-    },
-    {
-        title: "Plataforma del Archivo Judicial",
-        icono: iconoPlataformaArchivoJudicial,
-        description:
-            "Consulta de documentos y entrega de remesas al Archivo Judicial General.",
-        url: "",
-        docs: "/plataforma_archivo_judicial_general",
-    },
-    {
-        title: "Plataforma Orión",
-        icono: iconoPlataformaOrion,
-        description: "Administración de los expedientes del personal.",
-        url: "",
-        docs: "/plataforma_orion",
     },
 ];
 ---

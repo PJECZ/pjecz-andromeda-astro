@@ -7,87 +7,74 @@ title: Portal de Notarías - Edictos
 
 Los edictos son comunicaciones oficiales públicas cuyo objetivo es promulgar una disposición, hacer pública una resolución, dar noticia de la celebración de un acto o citar a una persona.
 
-## <a name="buscar-consultar"></a>Buscar y consultar
+En el portal, cada notaría ve y opera únicamente sus propios edictos.
 
-Ingrese al Portal de Notarías con la cuenta de correo electrónico proporcionada. La página de inicio se muestra así:
+## Página de inicio
 
-![De clic en Edictos](../../assets/img/portal_notarias/edictos/inicio.png)
+Al [ingresar](/portal_notarias/ingresar) verá el nombre de su notaría y su distrito judicial, el botón **Subir un edicto** y la tabla de **Últimos edictos**. Dé clic en **Ver todos** para ir al listado completo.
 
-Haga clic en el módulo **Edictos**. Se mostrará un listado con los edictos en orden cronológico inverso.
+## <a name="subir"></a>Subir un edicto
 
-![Listado](../../assets/img/portal_notarias/edictos/listado.png)
+1. Dé clic en **Subir un edicto** en la página de inicio, o en **Subir edicto** en el listado de edictos.
+2. Revise que el **Distrito judicial** y la **Autoridad** sean los de su notaría.
+3. En **Veces a publicar** elija de **1 vez** a **5 veces**.
+4. La **Publicación 1** es el día de hoy. Si eligió más de una vez, escriba la fecha de cada publicación adicional. Deben ser fechas posteriores a hoy, sin repetirse, y dentro de los siguientes 30 días.
+5. Escriba la **Descripción**, de hasta 64 caracteres.
+6. Arrastre el archivo PDF a la zona indicada, o dé clic en ella para buscarlo en su equipo. Solo se aceptan archivos PDF de hasta 30 MB.
+7. Revise todo y dé clic en **Subir edicto**. Si se arrepiente, dé clic en **Cancelar**.
 
-Utilice los botones **Anterior**, **No. de página** y **Siguiente** para navegar entre las páginas del listado. Si necesita visualizar más filas, seleccione otra cantidad en la opción **Mostrar**
+Al terminar, el portal le mostrará el detalle del edicto, donde puede obtener su acuse de recibo.
 
-También puede usar el buscador, escriba en uno o más campos cómo lo quiere filtrar y presione el botón **Lupa** o **ENTER** en su teclado. En cambio, el botón **Escoba** limpia los campos del buscador y deja el listado sin filtros.
+**Aproveche programar las publicaciones adicionales. Así no tendrá que volver a subir el mismo edicto en otra fecha.**
 
-![Buscar](../../assets/img/portal_notarias/edictos/filtros.png)
+## <a name="consultar"></a>Buscar y consultar
 
-Ubique el **Edicto** que desea consultar y haga clic sobre él para acceder a su detalle.
-En la vista detallada, encontrará los datos en el primer bloque, en el segundo las publicaciones futuras, y en el tercer la vista previa del archivo PDF (es necesario que el navegador tenga esta capacidad).
+En el menú dé clic en **Edictos**. Verá el listado de los edictos de su notaría.
 
-![Detalle](../../assets/img/portal_notarias/edictos/detalle.png)
+Para filtrar, use **Fecha desde**, **Fecha hasta** o **Descripción**. El listado se actualiza al escribir; también puede dar clic en el botón de la **lupa** (Buscar). El botón de la **escoba** (Limpiar) quita los filtros.
 
-Haga clic en el botón **Acuse** para generar un comprobante de publicación, el cual puede imprimir o guardar como archivo PDF.
+Use **‹ Anterior**, los números de página y **Siguiente ›** para moverse entre páginas.
 
-Si desea abrir en otra pestaña la página pública del sitio web pjecz.gob.mx ese edicto, de clic en **Enlace público para descargar PDF**.
+Dé clic en la descripción de un edicto para ver su detalle: distrito judicial, autoridad, fecha de publicación, descripción y veces a publicar.
 
-## Subir un edicto
+## <a name="acuse"></a>Acuse de recibo
 
-Haga clic en el botón **Subir**. Se mostrará el formulario para subir.
+En el detalle del edicto:
 
-![Subir](../../assets/img/portal_notarias/edictos/subir.png)
+- **Ver acuse de recibo** abre el acuse de la primera publicación en otra pestaña. Puede imprimirlo o guardarlo como PDF.
+- **Descargar archivo PDF** descarga el archivo que subió.
 
-Complete los campos requeridos. Los que aparecen en **negritas** son obligatorios:
+Si programó publicaciones adicionales, aparecen en la sección **Publicaciones futuras**. El botón del acuse de cada una (**Publicación 2**, **Publicación 3**, etc.) se habilita a partir de su fecha de publicación.
 
-1. **Elija la cantidad de veces a publicar** (para más de una vez elija las fechas futuras)
-2. **Escriba una breve decripción**
-3. **Adjuntar el archivo o arrastralo** (Sólo se permite el tipo de archivo PDF)
+## <a name="editar"></a>Editar un edicto
 
-Revise toda la información antes de guardar, ya que una vez guardado, el edicto será público de manera inmediata.
+Puede cambiar la **Fecha de publicación** y la **Descripción** de un edicto:
 
-Cuando termine, haga clic en el botón **Guardar**. Se mostrará el detalle del edicto publicado.
+- Dentro de las 24 horas siguientes a que lo subió.
+- Siempre que su fecha de publicación no haya pasado.
 
-**Aproveche la comodidad de programar las fechas futuras de publicación. Así ya no tendrá que preocuparse por volver a ingresar al sistema para subirlo nuevamente en otra fecha.**
+1. [Busque y entre al detalle](#consultar) del edicto.
+2. Dé clic en **Editar**. Si el botón no aparece, el edicto ya no se puede editar.
+3. Haga los cambios y dé clic en **Guardar**.
 
-## Editar
+El archivo PDF no se puede reemplazar. Si subió un archivo equivocado, [elimine el edicto](#eliminar) y [súbalo de nuevo](#subir).
 
-Podrá editar un edicto dentro de las 24 horas siguientes a su publicación. Transcurrido este plazo, no será posible realizar modificaciones.
+## <a name="eliminar"></a>Eliminar un edicto
 
-Para editar [busque y acceda al detalle](#buscar-consultar) de lo que quiera modificar.
+1. [Busque y entre al detalle](#consultar) del edicto.
+2. Dé clic en **Eliminar**.
+3. Confirme en la ventana que aparece.
 
-Haga clic en el botón **Editar** y se mostrará el formulario de edición:
+Al eliminar un edicto también se eliminan sus publicaciones futuras. **Un edicto eliminado no se puede recuperar.** En su detalle aparecerá la marca **Eliminado**.
 
-![Editar](../../assets/img/portal_notarias/edictos/editar.png)
+## Límites diarios
 
-Realice los cambios necesarios y haga clic en **Guardar**.
-Las modificaciones se reflejarán de inmediato en la consulta pública.
+Por seguridad, cada notaría tiene estos límites por día:
 
-## Eliminar
+- Hasta 10 edictos subidos.
+- Hasta 20 ediciones.
+- Hasta 10 eliminaciones.
 
-Podrá eliminar un edicto dentro de las 24 horas siguientes a su publicación. Transcurrido este plazo, no será posible eliminarlo.
+También hay un límite de consultas al listado por hora. Si alcanza un límite, el portal se lo indicará; podrá continuar más tarde o al día siguiente.
 
-Para eliminar [busque y entre al detalle](#buscar-consultar) de lo que quiera modificar.
-
-Haga clic en el botón **Eliminar**. Mostrará una pequeña ventana para confirmar:
-
-![Eliminar](../../assets/img/portal_notarias/edictos/eliminar.png)
-
-Verifique que desea eliminar el edicto y haga clic en **Eliminar**.
-Una vez eliminado, el detalle se mostrará con fondo oscuro.
-
-![Detalle eliminado](../../assets/img/portal_notarias/edictos/detalle-edicto-eliminado.png)
-
-
-## Recuperar
-
-Si ha eliminado un edicto por error, podrá recuperarlo si inmediatamente da clic en **Recuperar**. Pero internamente, si han pasado más de 24 horas, ya no será posible restaurarlo.
-
-Para recuperar un edicto eliminado, haga clic en el botón **Recuperar**. Se mostrará una ventana de confirmación:
-
-![Recuperar](../../assets/img/portal_notarias/edictos/recuperar.png)
-
-Verifique que desea recuperar el edicto y haga clic en **Recuperar**.
-Una vez restaurado, el detalle se mostrará con fondo claro.
-
-![Detalle recuperar](../../assets/img/portal_notarias/edictos/detalle-edicto-recuperar.png)
+Si al subir un edicto el portal le indica que su notaría no está activa o no tiene directorio para edictos, escríbanos a [edictos@pjecz.gob.mx](mailto:edictos@pjecz.gob.mx).

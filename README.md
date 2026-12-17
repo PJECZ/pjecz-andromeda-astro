@@ -4,7 +4,7 @@ Sitio web [justiciadigital.gob.mx](https://justiciadigital.gob.mx/) donde se doc
 
 ## Desarrollar
 
-Requiere [NodeJS](https://nodejs.org/) versión 22.
+Requiere [NodeJS](https://nodejs.org/) versión 24 (Astro 7 pide 22.23.4 o superior).
 
 Clonar el repositorio
 
