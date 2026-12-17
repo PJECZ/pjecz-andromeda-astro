@@ -54,7 +54,7 @@ Si entró con una cuenta equivocada, dé clic en **Usar otra cuenta** para regre
 - Si el portal rechaza un código correcto, revise que la fecha y la hora de su teléfono estén en modo automático.
 - Después de 5 códigos incorrectos, el portal le pedirá comenzar de nuevo.
 - Su código es personal. No lo anote, no lo envíe por correo o mensaje y no se lo dé a nadie. Nadie del Poder Judicial se lo pedirá.
-- Si cambia o pierde su teléfono, o borra la app, escríbanos a edictos@pjecz.gob.mx para reiniciar su verificación en dos pasos.
+- Si cambia o pierde su teléfono, o borra la app, escríbanos a [edictos@pjecz.gob.mx](mailto:edictos@pjecz.gob.mx) para reiniciar su verificación en dos pasos.
 - La sesión dura hasta 24 horas. Al terminar, abra el menú con su nombre y dé clic en **Salir**.
 - En **Mi perfil**, dentro del mismo menú, puede ver si su verificación en dos pasos está **Activa**.
 

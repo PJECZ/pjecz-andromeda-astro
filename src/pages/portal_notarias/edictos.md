@@ -77,4 +77,4 @@ Por seguridad, cada notaría tiene estos límites por día:
 
 También hay un límite de consultas al listado por hora. Si alcanza un límite, el portal se lo indicará; podrá continuar más tarde o al día siguiente.
 
-Si al subir un edicto el portal le indica que su notaría no está activa o no tiene directorio para edictos, escríbanos a edictos@pjecz.gob.mx.
+Si al subir un edicto el portal le indica que su notaría no está activa o no tiene directorio para edictos, escríbanos a [edictos@pjecz.gob.mx](mailto:edictos@pjecz.gob.mx).
