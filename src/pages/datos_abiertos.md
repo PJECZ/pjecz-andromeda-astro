@@ -18,8 +18,10 @@ Módulos en formato JSON:
 - Glosas
 - Listas de Acuerdos
 - Materias
+- Peritos
 - REDAMS (Registro Estatal de Deudores Alimentarios Morosos)
 - REPSVM – Agresores (Registro Estatal de Personas Sancionadas por Violencia contra las Mujeres)
+- Tipos de Peritos
 - Versiones Públicas de Sentencias
 
 Módulos con descarga de archivos PDF:
@@ -29,16 +31,17 @@ Módulos con descarga de archivos PDF:
 - Listas de Acuerdos
 - Versiones Públicas de Sentencias
 
-La documentación técnica (Swagger) está en https://datos.justiciadigital.gob.mx/docs
+La documentación técnica (Swagger) está en [https://datos.justiciadigital.gob.mx/docs](https://datos.justiciadigital.gob.mx/docs)
 
 ## Cómo obtener una clave de acceso
 
 Para usar la API se necesita una clave de acceso (API-Key). Para solicitarla, escriba un [mensaje por correo electrónico](#contacto) con los siguientes datos:
 
 - Nombre completo.
+- Correo electrónico.
 - Empresa, institución o despacho, si aplica.
 - Uso que dará a la información.
-- Módulos que desea consultar.
+- Declaración de que respetará las [Políticas de Uso](https://justiciadigital.gob.mx/service_terms)
 
 La clave es personal e intransferible. Debe enviarse en el encabezado X-Api-Key de cada solicitud. Le pedimos no publicarla en repositorios ni incluirla en código del lado del cliente.
 
@@ -61,7 +64,7 @@ Todas las solicitudes quedan registradas.
 
 ## Condiciones de uso
 
-Al utilizar la API, usted acepta las [Políticas de Uso de Justicia Digital](https://justiciadigital.gob.mx/service_terms). Entre ellas:
+Al utilizar la API, usted acepta las [Políticas de Uso](https://justiciadigital.gob.mx/service_terms). Entre ellas:
 
 - Puede copiar, distribuir, adaptar y aprovechar la información, incluso con fines comerciales, siempre que otorgue el crédito al Poder Judicial del Estado de Coahuila de Zaragoza como autor y, cuando sea posible, indique la fuente.
 - No debe usar la información para engañar, alterar su sentido ni dar a entender que el Poder Judicial respalda su producto o servicio.
